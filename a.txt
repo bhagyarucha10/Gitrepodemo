@@ -1,2 +1,4 @@
 welcome to git session
 happy learning
+on friday
+its a mornignsession on git
